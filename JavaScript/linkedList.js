@@ -3,7 +3,7 @@
 /**
  * Node constructs
  * @class
- * @classdesc A node that creates an obj with value and next (next default to null)
+ * @classdesc An object that creates a node with value and next (next default to null)
  * @author Ariori Abdulrafiu
  * @version 1.0
  * 
