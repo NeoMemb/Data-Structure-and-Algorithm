@@ -1,0 +1,13 @@
+{
+  "name": "dsa-javascript",
+  "version": "1.0.0",
+  "description": "Data structures and algorithms in JavaScript",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/",
+    "demo": "node examples/demo.js"
+  },
+  "author": "Ariori Abdulrafiu",
+  "license": "MIT"
+}
