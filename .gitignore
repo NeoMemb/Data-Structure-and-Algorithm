@@ -14,4 +14,4 @@ node_modules/
 # Editors / OS
 .DS_Store
 Thumbs.db
-.vscode/
+config.bat
